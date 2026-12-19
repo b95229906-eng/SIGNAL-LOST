@@ -1,0 +1,252 @@
+
+/* =================================
+   SIGNAL LOST - MAIN DESIGN
+================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #050a12;
+    color: #eaf7ff;
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    min-height: 100vh;
+}
+
+/* BACKGROUND EFFECT */
+
+body {
+    background-image:
+        radial-gradient(circle at 50% 0%, #102c45 0%, transparent 45%);
+}
+
+/* HEADER */
+
+header {
+    width: 100%;
+    padding: 22px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: rgba(5, 12, 22, 0.9);
+    border-bottom: 1px solid rgba(0, 220, 255, 0.2);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    backdrop-filter: blur(12px);
+}
+
+header h1 {
+    font-size: 24px;
+    letter-spacing: 4px;
+    color: #00e5ff;
+    text-shadow: 0 0 15px #00bfff;
+}
+
+/* NAVIGATION */
+
+nav {
+    display: flex;
+    gap: 25px;
+}
+
+nav a {
+    color: #b8d7e8;
+    text-decoration: none;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #00e5ff;
+    text-shadow: 0 0 10px #00e5ff;
+}
+
+/* MAIN CONTENT */
+
+main {
+    width: 100%;
+    max-width: 1200px;
+    margin: auto;
+    padding: 40px 7%;
+}
+
+/* ALL SECTIONS */
+
+section {
+    margin-bottom: 35px;
+    padding: 35px;
+    background: rgba(12, 26, 42, 0.75);
+    border: 1px solid rgba(0, 220, 255, 0.16);
+    border-radius: 14px;
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.25);
+    transition: 0.3s;
+}
+
+section:hover {
+    border-color: rgba(0, 220, 255, 0.5);
+}
+
+/* HEADINGS */
+
+h2 {
+    color: #00e5ff;
+    font-size: 27px;
+    margin-bottom: 18px;
+    letter-spacing: 2px;
+}
+
+p {
+    color: #b5c9d8;
+    margin-bottom: 10px;
+}
+
+/* HOME SECTION */
+
+#home {
+    min-height: 350px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    background:
+        linear-gradient(110deg, rgba(0, 25, 45, 0.95), rgba(8, 18, 32, 0.8));
+    border-color: rgba(0, 229, 255, 0.35);
+}
+
+#home h2 {
+    font-size: clamp(34px, 7vw, 58px);
+    letter-spacing: 5px;
+    text-shadow: 0 0 22px rgba(0, 229, 255, 0.6);
+}
+
+#home p {
+    font-size: 16px;
+}
+
+/* BUTTONS */
+
+button {
+    padding: 12px 22px;
+    margin: 8px 5px 8px 0;
+    background: transparent;
+    color: #00e5ff;
+    border: 1px solid #00bfff;
+    border-radius: 6px;
+    font-size: 14px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #00c8e8;
+    color: #03101b;
+    box-shadow: 0 0 20px rgba(0, 229, 255, 0.5);
+}
+
+/* ROOM BUTTONS */
+
+#rooms button {
+    min-width: 170px;
+    margin: 8px;
+    background: rgba(0, 100, 150, 0.1);
+}
+
+/* INVENTORY */
+
+#inventory {
+    min-height: 140px;
+}
+
+/* PUZZLE */
+
+#puzzle input {
+    padding: 12px;
+    width: 100%;
+    max-width: 300px;
+    margin: 12px 0;
+    background: #071522;
+    color: white;
+    border: 1px solid #008cae;
+    border-radius: 6px;
+    outline: none;
+}
+
+#puzzle input:focus {
+    border-color: #00e5ff;
+    box-shadow: 0 0 12px rgba(0, 229, 255, 0.25);
+}
+
+/* FOOTER */
+
+footer {
+    text-align: center;
+    padding: 28px 15px;
+    background: #03070d;
+    border-top: 1px solid rgba(0, 220, 255, 0.2);
+}
+
+footer p {
+    font-size: 13px;
+    color: #6f91a5;
+}
+
+/* MOBILE RESPONSIVENESS */
+
+@media (max-width: 600px) {
+
+    header {
+        flex-direction: column;
+        gap: 15px;
+        padding: 18px 5%;
+    }
+
+    header h1 {
+        font-size: 21px;
+    }
+
+    nav {
+        gap: 18px;
+    }
+
+    nav a {
+        font-size: 13px;
+    }
+
+    main {
+        padding: 25px 5%;
+    }
+
+    section {
+        padding: 23px 18px;
+    }
+
+    #home {
+        min-height: 300px;
+    }
+
+    #home h2 {
+        font-size: 34px;
+    }
+
+    h2 {
+        font-size: 22px;
+    }
+
+    #rooms button {
+        width: 100%;
+        margin: 7px 0;
+    }
+
+    button {
+        max-width: 100%;
+    }
+}
